@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Card Hover Effect</title>
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+  <!-- กล่องแถวบน: เอาแค่ 3 การ์ด -->
+  <div class="container top-cards">
+    <div class="card nam1">
+      <div class="product"onclick="showMessage('เอ็นโด มาโมรุ  คือตัวเอกของInazuma Elevenเขาเป็นผู้รักษาประตูและกัปตันทีม Raimonและต่อมาเป็นInazuma Japann')">
+        <span class="number">01</span>
+        <span class="sneakers"> inazuma eleven</span>
+        <span class="price">กองกลาง</span>
+        <img src="ma.webp">
+      </div>
+      <div class="title">
+        <h2>มัทสึคาเซะ เท็นมะ</h2>
+      </div>
+    </div>
+
+    <div class="card nam2">
+      <div class="product"
+      onclick="showMessage('โกเอนจิ ชูยะ เป็นหนึ่งในตัวละครหลักของ ซีรีส์ Inazuma Eleven ฉบับดั้งเดิม ปรากฏตัวครั้ง แรกใน เกม Inazuma Elevenในฐานะนักเรียนย้ายมาจากKidokawa Seishuuและไม่นานเขาก็ได้เข้าร่วมชมรมฟุตบอล Raimon')">
+        <span class="number">10</span>
+        <span class="sneakers"> inazuma eleven</span>
+        <span class="price">กองหน้า</span>
+        <img src="g.png">
+      </div>
+      <div class="title">
+        <h2>สึรุงิ เคียวสุเกะ</h2>
+      </div>
+    </div>
+
+    <div class="card nam3">
+      <div class="product" onclick="showMessage('คิโด ยูโตะ เป็นหนึ่ง ในตัวละครหลักของ ซีรีส์ Inazuma Elevenเขาเป็นกองกลางและกัปตันทีมTeikoku Gakuenแต่ต่อมาได้เป็นกองกลางให้กับRaimon , Second RaimonและInazuma Japan')">
+        <span class="number">14</span>
+        <span class="sneakers"> inazuma eleven</span>
+        <span class="price">กองกลาง</span>
+        <img src="k.webp">
+      </div>
+      <div class="title">
+        <h2>คิโด ยูโตะ</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- แถวล่าง (ถ้ามีการ์ดอื่นๆ ก็ใส่ตรงนี้) -->
+  <div class="container bottom-cards">
+    <!-- card อื่นๆ ที่คุณอยากเพิ่ม -->
+  </div>
+
+  <script src="vanilla-tilt.js"></script>
+  <script type="text/javascript">
+    VanillaTilt.init(document.querySelectorAll(".card"), {
+      max: 25,
+      speed: 5000,
+      glare: true,
+      "max-glare": 0.5,
+    });
+  </script>
+
+  <div class="blur-box" id="messageBox">
+  </div>
+
+  <button><a href="index.html" class="but2-1">home</a></button>
+  <!-- From Uiverse.io by andrew-demchenk0 --> 
+<label class="switch">
+  <input class="toggle" type="checkbox">
+  <span class="slider"></span>
+  <span class="card-side"></span>
+</label>
+</body>
+</html>

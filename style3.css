@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,800;1,800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  transition: 0.3s ease-in-out;
+}
+
+body {
+  background-image: url(sgo.webp);
+  width: 100%;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center; /* ✅ จัดให้อยู่กลาง */
+  backdrop-filter: blur(5px);
+  display: flex;
+  flex-direction: column; /* เอาแถวบน/ล่างซ้อนกัน */
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 40px;
+  gap: 40px;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 20px;
+}
+
+/* แถวบนให้การ์ดเล็กลง */
+.top-cards .card {
+  width: 160px;   /* ลดขนาดลง */
+  height: 260px;
+}
+
+.card {
+  border-radius: 12px;
+  transform-style: preserve-3d;
+}
+.card.nam1 { background: linear-gradient(135deg, #fffb09, #f18329); }
+.card.nam2 { background: linear-gradient(135deg, #f21111, #ff5e00); }
+.card.nam3 { background: linear-gradient(135deg, #fbff00, #ff0000); }
+
+.card .product {
+  height: 85%;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  position: relative;
+  transform-style: preserve-3d;
+}
+.product .number {
+  font-size: 60px; /* ลด font ตามการ์ด */
+  line-height: 60px;
+  font-style: italic;
+  opacity: 0.25;
+}
+.product .sneakers {
+  font-size: 20px;
+  line-height: 25px;
+  font-style: italic;
+  opacity: 0.7;
+}
+.product img {
+  height: 130px; /* ย่อรูป */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate3d(-35%, -45%, 0);
+  pointer-events: none;
+}
+.product .price {
+  background: rgba(255, 255, 255, 0.15);
+  margin-top: auto;
+  margin-left: auto;
+  margin-right: -15px;
+  padding: 4px 15px;
+  border-radius: 99px 0 0 99px;
+}
+
+.card .title {
+  height: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 0 12px 12px;
+  transform-style: preserve-3d;
+  font-size: 14px;
+}
+.card.nam1 .title { background: #039BE5; }
+.card.nam2 .title { background: #ff0000; }
+.card.nam3 .title { background: #0239a0; }
+
+.card:hover .product img {
+  transform: translate3d(-50%, -40%, 60px);
+}
+.card:hover .product .number {
+  transform: translateZ(30px);
+  opacity: 1;
+}
+.card:hover .product .sneakers {
+  transform: translateZ(30px);
+  opacity: 0.85;
+}
+.card:hover .product .price {
+  transform: translateZ(15px);
+}
+.card:hover .title h2 {
+  transform: translateZ(15px);
+}
+
+.blur-box {
+  width: 80%;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 20px;
+  color: white;
+  font-size: 18px;
+  margin-top: 3%;
+}
+/* From Uiverse.io by andrew-demchenk0 */ 
+.switch {
+  --input-focus: #2d8cf0;
+  --font-color: #323232;
+  --font-color-sub: #666;
+  --bg-color: #fff;
+  --bg-color-alt: #666;
+  --main-color: #323232;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 50px;
+  height: 20px;
+}
+
+.toggle {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: 2px solid var(--main-color);
+  box-shadow: 4px 4px var(--main-color);
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--bg-colorcolor);
+  transition: 0.3s;
+}
+
+.slider:before {
+  box-sizing: border-box;
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  border: 2px solid var(--main-color);
+  border-radius: 5px;
+  left: -2px;
+  bottom: 2px;
+  background-color: var(--bg-color);
+  box-shadow: 0 3px 0 var(--main-color);
+  transition: 0.3s;
+}
+
+.toggle:checked + .slider {
+  background-color: var(--input-focus);
+}
+
+.toggle:checked + .slider:before {
+  transform: translateX(30px);
+}
